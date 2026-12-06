@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+config.cpython-*
+
+# Data files (all subdirectories)
+project/data/interim/
+project/data/processed/
+project/data/raw/
+project/data/*.csv
+project/data/*.parquet
+project/data/*.pkl
+project/data/*.parq*
+
+# Models (likely large binary files)
+project/models/
+
+# Reports (generated outputs)
+project/reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
