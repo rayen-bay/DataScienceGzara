@@ -182,7 +182,7 @@ def plot_window_curve(res):
     ax.set_xlabel("Fenêtre d'observation (min)")
     ax.set_ylabel("Macro-F1 poolé (LOEO)")
     ax.set_title("Détection précoce : macro-F1 selon la fenêtre")
-    ax.legend(fontsize=7)
+    ax.legend(fontsize=7, loc="center left", bbox_to_anchor=(1.01, 0.5))
     ax.grid(alpha=.3)
     fig.tight_layout()
     path = config.FIG_DIR / "07_macro_f1_vs_window.png"
@@ -206,8 +206,9 @@ def plot_confusion(oof, model, W):
                     color="white" if cm[i, j] > .5 else "black")
     ax.set_xlabel("Prédit")
     ax.set_ylabel("Réel")
-    ax.set_title(f"{model}, {W} min (normalisé par ligne)")
-    fig.colorbar(im)
+    ax.set_title(f"{model}, {W}  min", fontsize=10)
+    cbar = fig.colorbar(im, ax=ax)
+    cbar.set_label("Normalisé par ligne")
     fig.tight_layout()
     path = config.FIG_DIR / f"07_confusion_{model}_w{W}.png"
     fig.savefig(path, dpi=150)
