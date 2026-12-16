@@ -4,6 +4,8 @@ scipy==1.17.0
 networkx==3.6.1
 scikit-learn==1.8.0
 lightgbm==4.7.0
+xgboost==3.4.1
+imbalanced-learn==0.14.2
 shap==0.54.1
 matplotlib==3.10.8
 pyarrow==26.0.1
@@ -11,3 +13,5 @@ requests==2.33.1
 tqdm==4.67.3
 joblib==1.5.3
 streamlit==1.68.0
+torch==2.15.0
+sentence-transformers==6.3.0
